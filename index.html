@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#080b16" />
+    <title>謎のボタン</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header>
+      <p class="eyebrow">UNEXPLAINED OBJECT No. 001</p>
+      <h1>謎のボタン</h1>
+    </header>
+
+    <main id="stage">
+      <p id="message" role="status" aria-live="polite">そこにある。それだけ。</p>
+      <div id="button-zone">
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <button id="mystery-button" type="button" aria-label="押すな">
+          <span id="button-label">押すな</span>
+        </button>
+      </div>
+    </main>
+
+    <footer>
+      <p class="count-label">観測された接触</p>
+      <p><span id="count">00</span><span class="unit">回</span></p>
+      <p id="hint">※ 何が起きても責任は取りません</p>
+    </footer>
+
+    <div id="flash" aria-hidden="true"></div>
+    <div id="milestone" role="status" aria-live="assertive"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
